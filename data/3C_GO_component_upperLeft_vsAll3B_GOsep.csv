@@ -1,0 +1,31 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+respiratory chain complex III ,GO:0045275,7,6,1.46,+,4.12,4.55E-04,1.45E-02
+cytochrome complex ,GO:0070069,12,9,2.5,+,3.6,8.17E-05,3.31E-03
+RNA polymerase III complex ,GO:0005666,11,8,2.29,+,3.49,3.01E-04,1.05E-02
+RNA polymerase I complex ,GO:0005736,17,10,3.54,+,2.83,6.50E-04,1.98E-02
+cytosolic large ribosomal subunit ,GO:0022625,75,44,15.61,+,2.82,2.60E-13,4.75E-11
+acetyltransferase complex ,GO:1902493,16,9,3.33,+,2.7,1.90E-03,4.62E-02
+cytosolic ribosome ,GO:0022626,130,72,27.07,+,2.66,1.70E-19,4.14E-17
+large ribosomal subunit ,GO:0015934,102,53,21.24,+,2.5,6.82E-13,9.95E-11
+respiratory chain complex ,GO:0098803,27,14,5.62,+,2.49,3.19E-04,1.06E-02
+ribosomal subunit ,GO:0044391,173,88,36.02,+,2.44,1.60E-20,5.83E-18
+ribosome ,GO:0005840,177,90,36.85,+,2.44,5.37E-21,3.92E-18
+cytosolic small ribosomal subunit ,GO:0022627,56,27,11.66,+,2.32,4.79E-06,2.33E-04
+small ribosomal subunit ,GO:0015935,73,35,15.2,+,2.3,1.43E-07,1.49E-05
+DNA-directed RNA polymerase complex ,GO:0000428,39,17,8.12,+,2.09,1.09E-03,2.95E-02
+RNA polymerase complex ,GO:0030880,39,17,8.12,+,2.09,1.09E-03,2.85E-02
+organelle inner membrane ,GO:0019866,114,46,23.73,+,1.94,1.05E-06,6.37E-05
+mitochondrial inner membrane ,GO:0005743,112,44,23.32,+,1.89,3.56E-06,2.00E-04
+mitochondrial membrane ,GO:0031966,133,52,27.69,+,1.88,6.21E-07,4.12E-05
+mitochondrial envelope ,GO:0005740,147,54,30.61,+,1.76,3.73E-06,1.94E-04
+preribosome ,GO:0030684,113,41,23.53,+,1.74,1.02E-04,3.92E-03
+transferase complex ,GO:1990234,129,46,26.86,+,1.71,6.58E-05,2.83E-03
+organelle envelope ,GO:0031967,203,67,42.26,+,1.59,1.48E-05,6.77E-04
+ribonucleoprotein complex ,GO:1990904,356,110,74.12,+,1.48,4.78E-07,3.49E-05
+intracellular membraneless organelle ,GO:0043232,563,159,117.22,+,1.36,4.17E-07,3.81E-05
+membraneless organelle ,GO:0043228,563,159,117.22,+,1.36,4.17E-07,3.38E-05
+organelle membrane ,GO:0031090,346,95,72.04,+,1.32,1.20E-03,3.01E-02
+protein-containing complex ,GO:0032991,865,233,180.09,+,1.29,1.49E-09,1.81E-07
+membrane ,GO:0016020,445,118,92.65,+,1.27,1.01E-03,2.82E-02
+nucleus ,GO:0005634,1007,178,209.66,-,0.85,2.96E-04,1.08E-02
+peptidase complex ,GO:1905368,42,1,8.74,-,0.11,8.82E-04,2.57E-02

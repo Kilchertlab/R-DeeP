@@ -1,0 +1,31 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+"mitochondrial electron transport, ubiquinol to cytochrome c ",GO:0006122,8,7,1.67,+,4.2,1.07E-04,1.42E-02
+regulation of translational fidelity ,GO:0006450,10,8,2.08,+,3.84,1.00E-04,1.40E-02
+termination of RNA polymerase I transcription ,GO:0006363,12,9,2.5,+,3.6,8.17E-05,1.19E-02
+termination of RNA polymerase III transcription ,GO:0006386,11,8,2.29,+,3.49,3.01E-04,3.15E-02
+transcription initiation at RNA polymerase III promoter ,GO:0006384,11,8,2.29,+,3.49,3.01E-04,3.04E-02
+transcription by RNA polymerase III ,GO:0006383,11,8,2.29,+,3.49,3.01E-04,2.94E-02
+transcription initiation at RNA polymerase I promoter ,GO:0006361,15,10,3.12,+,3.2,1.51E-04,1.76E-02
+rRNA transcription ,GO:0009303,19,12,3.96,+,3.03,6.85E-05,1.05E-02
+nucleolar large rRNA transcription by RNA polymerase I ,GO:0042790,18,11,3.75,+,2.94,2.14E-04,2.41E-02
+transcription by RNA polymerase I ,GO:0006360,21,12,4.37,+,2.74,2.65E-04,2.87E-02
+cytoplasmic translation ,GO:0002181,210,87,43.72,+,1.99,4.38E-13,4.27E-10
+translation ,GO:0006412,268,108,55.8,+,1.94,2.17E-15,6.35E-12
+protein biosynthetic process ,GO:0160307,268,108,55.8,+,1.94,2.17E-15,3.17E-12
+transmembrane transport ,GO:0055085,105,41,21.86,+,1.88,1.03E-05,2.50E-03
+protein metabolic process ,GO:0019538,507,153,105.56,+,1.45,4.11E-09,2.40E-06
+gene expression ,GO:0010467,687,192,143.03,+,1.34,1.13E-08,5.50E-06
+macromolecule biosynthetic process ,GO:0009059,729,203,151.78,+,1.34,2.92E-09,2.13E-06
+macromolecule metabolic process ,GO:0043170,887,232,184.67,+,1.26,6.66E-08,2.78E-05
+catabolic process ,GO:0009056,273,31,56.84,-,0.55,1.64E-05,3.70E-03
+small molecule metabolic process ,GO:0044281,355,40,73.91,-,0.54,2.96E-07,1.08E-04
+oxoacid metabolic process ,GO:0043436,189,20,39.35,-,0.51,1.39E-04,1.77E-02
+organic acid metabolic process ,GO:0006082,189,20,39.35,-,0.51,1.39E-04,1.70E-02
+carboxylic acid metabolic process ,GO:0019752,183,18,38.1,-,0.47,4.91E-05,7.98E-03
+L-amino acid metabolic process ,GO:0170033,93,5,19.36,-,0.26,3.57E-05,6.52E-03
+proteinogenic amino acid metabolic process ,GO:0170039,96,5,19.99,-,0.25,2.45E-05,5.11E-03
+alpha-amino acid metabolic process ,GO:1901605,101,5,21.03,-,0.24,7.08E-06,1.88E-03
+proteinogenic amino acid biosynthetic process ,GO:0170038,77,3,16.03,-,0.19,3.78E-05,6.51E-03
+alpha-amino acid biosynthetic process ,GO:1901607,79,3,16.45,-,0.18,2.47E-05,4.82E-03
+amino acid biosynthetic process ,GO:0008652,84,3,17.49,-,0.17,6.65E-06,2.16E-03
+L-amino acid biosynthetic process ,GO:0170034,74,2,15.41,-,0.13,7.03E-06,2.06E-03

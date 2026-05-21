@@ -1,0 +1,109 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+nuclear mRNA surveillance of mRNA 3'-end processing ,GO:0071031,4,4,0.34,+,11.81,4.96E-05,2.55E-03
+telomerase holoenzyme complex assembly ,GO:1905323,5,4,0.42,+,9.45,2.32E-04,9.41E-03
+nuclear polyadenylation-dependent CUT catabolic process ,GO:0071039,7,5,0.59,+,8.43,7.48E-05,3.47E-03
+CUT catabolic process ,GO:0071034,9,6,0.76,+,7.87,2.28E-05,1.36E-03
+spliceosomal snRNP assembly ,GO:0000387,12,7,1.02,+,6.89,1.51E-05,1.00E-03
+"co-transcriptional mRNA 3'-end processing, cleavage and polyadenylation pathway ",GO:0180010,12,6,1.02,+,5.9,2.02E-04,8.44E-03
+"co-transcriptional RNA 3'-end processing, cleavage and polyadenylation pathway ",GO:0180012,13,6,1.1,+,5.45,3.49E-04,1.29E-02
+RNA splicing ,GO:0008380,80,35,6.77,+,5.17,1.83E-18,6.67E-16
+mRNA 3'-end processing ,GO:0031124,14,6,1.19,+,5.06,5.68E-04,2.03E-02
+"mRNA cis splicing, via spliceosome ",GO:0045292,62,26,5.25,+,4.95,2.77E-13,4.50E-11
+mRNA processing ,GO:0006397,105,44,8.89,+,4.95,2.27E-22,9.48E-20
+"mRNA splicing, via spliceosome ",GO:0000398,74,31,6.27,+,4.95,1.02E-15,2.29E-13
+"RNA splicing, via transesterification reactions with bulged adenosine as nucleophile ",GO:0000377,74,31,6.27,+,4.95,1.02E-15,2.13E-13
+"RNA splicing, via transesterification reactions ",GO:0000375,74,31,6.27,+,4.95,1.02E-15,1.99E-13
+nuclear RNA surveillance ,GO:0071027,29,12,2.46,+,4.89,1.32E-06,1.24E-04
+mRNA metabolic process ,GO:0016071,144,55,12.19,+,4.51,7.01E-26,6.83E-23
+RNA surveillance ,GO:0071025,33,12,2.79,+,4.29,6.66E-06,5.27E-04
+"maturation of SSU-rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) ",GO:0000462,25,9,2.12,+,4.25,1.12E-04,5.03E-03
+"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay ",GO:0000184,20,7,1.69,+,4.13,8.24E-04,2.68E-02
+mRNA catabolic process ,GO:0006402,52,18,4.4,+,4.09,6.64E-08,7.47E-06
+nuclear-transcribed mRNA catabolic process ,GO:0000956,50,17,4.23,+,4.02,2.15E-07,2.33E-05
+nucleic acid catabolic process ,GO:0141188,63,21,5.33,+,3.94,1.04E-08,1.45E-06
+RNA catabolic process ,GO:0006401,63,21,5.33,+,3.94,1.04E-08,1.38E-06
+positive regulation of mRNA metabolic process ,GO:1903313,27,9,2.29,+,3.94,2.21E-04,9.09E-03
+nuclear mRNA surveillance ,GO:0071028,21,7,1.78,+,3.94,1.15E-03,3.46E-02
+regulation of mRNA metabolic process ,GO:1903311,33,11,2.79,+,3.94,4.27E-05,2.23E-03
+regulation of mRNA stability ,GO:0043488,28,9,2.37,+,3.8,3.02E-04,1.16E-02
+regulation of RNA stability ,GO:0043487,28,9,2.37,+,3.8,3.02E-04,1.15E-02
+RNA destabilization ,GO:0050779,25,8,2.12,+,3.78,6.87E-04,2.36E-02
+spliceosomal complex assembly ,GO:0000245,25,8,2.12,+,3.78,6.87E-04,2.34E-02
+mRNA destabilization ,GO:0061157,25,8,2.12,+,3.78,6.87E-04,2.31E-02
+regulation of mRNA catabolic process ,GO:0061013,29,9,2.46,+,3.66,4.07E-04,1.47E-02
+maturation of SSU-rRNA ,GO:0030490,42,13,3.56,+,3.66,2.06E-05,1.26E-03
+positive regulation of mRNA catabolic process ,GO:0061014,26,8,2.2,+,3.63,9.22E-04,2.90E-02
+RNA 3'-end processing ,GO:0031123,33,10,2.79,+,3.58,2.39E-04,9.57E-03
+positive regulation of catabolic process ,GO:0009896,28,8,2.37,+,3.37,1.58E-03,4.41E-02
+RNA processing ,GO:0006396,264,75,22.36,+,3.35,1.16E-26,1.69E-23
+tRNA processing ,GO:0008033,43,12,3.64,+,3.3,1.36E-04,5.92E-03
+cytoplasmic translational initiation ,GO:0002183,37,10,3.13,+,3.19,6.67E-04,2.32E-02
+negative regulation of gene expression ,GO:0010629,87,23,7.37,+,3.12,2.66E-07,2.78E-05
+ribosomal small subunit biogenesis ,GO:0042274,59,15,5,+,3,6.33E-05,3.09E-03
+translational initiation ,GO:0006413,40,10,3.39,+,2.95,1.30E-03,3.87E-02
+RNA biosynthetic process ,GO:0032774,330,82,27.94,+,2.93,3.85E-25,2.25E-22
+nucleic acid biosynthetic process ,GO:0141187,332,82,28.11,+,2.92,6.15E-25,3.00E-22
+RNA metabolic process ,GO:0016070,383,92,32.43,+,2.84,5.42E-28,1.58E-24
+positive regulation of RNA metabolic process ,GO:0051254,60,14,5.08,+,2.76,3.04E-04,1.14E-02
+nucleobase-containing compound catabolic process ,GO:0034655,90,21,7.62,+,2.76,8.47E-06,6.35E-04
+ribonucleoprotein complex biogenesis ,GO:0022613,258,59,21.85,+,2.7,4.50E-15,7.74E-13
+negative regulation of macromolecule biosynthetic process ,GO:0010558,102,23,8.64,+,2.66,5.62E-06,4.69E-04
+nucleic acid metabolic process ,GO:0090304,415,93,35.14,+,2.65,9.15E-26,6.69E-23
+protein-RNA complex organization ,GO:0071826,109,24,9.23,+,2.6,5.37E-06,4.61E-04
+negative regulation of macromolecule metabolic process ,GO:0010605,105,23,8.89,+,2.59,9.50E-06,6.77E-04
+negative regulation of biosynthetic process ,GO:0009890,106,23,8.98,+,2.56,1.13E-05,7.65E-04
+protein-RNA complex assembly ,GO:0022618,108,23,9.15,+,2.51,1.57E-05,1.02E-03
+negative regulation of metabolic process ,GO:0009892,109,23,9.23,+,2.49,1.84E-05,1.15E-03
+rRNA processing ,GO:0006364,133,28,11.26,+,2.49,2.05E-06,1.87E-04
+tRNA metabolic process ,GO:0006399,88,18,7.45,+,2.42,2.49E-04,9.72E-03
+nucleobase-containing compound biosynthetic process ,GO:0034654,415,83,35.14,+,2.36,2.50E-18,8.12E-16
+ribosome biogenesis ,GO:0042254,203,39,17.19,+,2.27,2.90E-07,2.93E-05
+rRNA metabolic process ,GO:0016072,155,29,13.13,+,2.21,2.61E-05,1.47E-03
+regulation of gene expression ,GO:0010468,178,33,15.07,+,2.19,5.79E-06,4.70E-04
+macromolecule modification ,GO:0043412,92,17,7.79,+,2.18,1.52E-03,4.29E-02
+regulation of RNA metabolic process ,GO:0051252,98,18,8.3,+,2.17,1.13E-03,3.44E-02
+regulation of macromolecule biosynthetic process ,GO:0010556,182,33,15.41,+,2.14,8.50E-06,6.22E-04
+regulation of biosynthetic process ,GO:0009889,186,33,15.75,+,2.1,1.84E-05,1.17E-03
+regulation of macromolecule metabolic process ,GO:0060255,195,33,16.51,+,2,5.41E-05,2.73E-03
+nucleobase-containing compound metabolic process ,GO:0006139,558,94,47.25,+,1.99,5.78E-16,1.41E-13
+negative regulation of cellular process ,GO:0048523,143,24,12.11,+,1.98,7.85E-04,2.61E-02
+negative regulation of biological process ,GO:0048519,143,24,12.11,+,1.98,7.85E-04,2.58E-02
+cellular component biogenesis ,GO:0044085,400,67,33.87,+,1.98,4.34E-10,6.34E-08
+regulation of metabolic process ,GO:0019222,201,33,17.02,+,1.94,7.96E-05,3.64E-03
+macromolecule catabolic process ,GO:0009057,159,26,13.46,+,1.93,8.26E-04,2.66E-02
+protein-containing complex assembly ,GO:0065003,157,25,13.3,+,1.88,1.36E-03,4.01E-02
+gene expression ,GO:0010467,687,109,58.18,+,1.87,8.65E-18,2.53E-15
+protein-containing complex organization ,GO:0043933,177,28,14.99,+,1.87,8.93E-04,2.84E-02
+macromolecule biosynthetic process ,GO:0009059,729,109,61.73,+,1.77,2.24E-15,4.09E-13
+macromolecule metabolic process ,GO:0043170,887,123,75.11,+,1.64,5.72E-16,1.52E-13
+regulation of cellular process ,GO:0050794,278,38,23.54,+,1.61,1.47E-03,4.16E-02
+regulation of biological process ,GO:0050789,281,38,23.8,+,1.6,1.62E-03,4.44E-02
+cellular component organization or biogenesis ,GO:0071840,583,78,49.37,+,1.58,8.97E-07,8.74E-05
+biosynthetic process ,GO:0009058,1012,112,85.7,+,1.31,8.04E-06,6.19E-04
+primary metabolic process ,GO:0044238,1185,124,100.35,+,1.24,2.68E-05,1.48E-03
+organophosphate metabolic process ,GO:0019637,175,2,14.82,-,0.13,2.40E-05,1.41E-03
+phosphate-containing compound metabolic process ,GO:0006796,177,2,14.99,-,0.13,2.42E-05,1.39E-03
+phosphorus metabolic process ,GO:0006793,184,2,15.58,-,0.13,1.03E-05,7.18E-04
+nucleotide metabolic process ,GO:0009117,103,1,8.72,-,0.11,1.61E-03,4.44E-02
+protein maturation ,GO:0051604,105,1,8.89,-,0.11,1.66E-03,4.48E-02
+small molecule metabolic process ,GO:0044281,355,3,30.06,-,0.1,1.07E-11,1.65E-09
+amino acid metabolic process ,GO:0006520,133,1,11.26,-,0.09,1.33E-04,5.91E-03
+nucleoside phosphate metabolic process ,GO:0006753,140,1,11.86,-,0.08,5.65E-05,2.80E-03
+nucleobase-containing small molecule metabolic process ,GO:0055086,147,1,12.45,-,0.08,3.66E-05,1.95E-03
+small molecule biosynthetic process ,GO:0044283,177,1,14.99,-,0.07,2.65E-06,2.35E-04
+purine-containing compound metabolic process ,GO:0072521,103,0,8.72,-, < 0.01,1.60E-04,6.79E-03
+carbohydrate derivative biosynthetic process ,GO:1901137,89,0,7.54,-, < 0.01,6.00E-04,2.11E-02
+carbohydrate derivative metabolic process ,GO:1901135,123,0,10.42,-, < 0.01,2.80E-05,1.52E-03
+proteinogenic amino acid metabolic process ,GO:0170039,96,0,8.13,-, < 0.01,2.45E-04,9.68E-03
+proteinogenic amino acid biosynthetic process ,GO:0170038,77,0,6.52,-, < 0.01,1.41E-03,4.13E-02
+L-amino acid metabolic process ,GO:0170033,93,0,7.88,-, < 0.01,3.82E-04,1.40E-02
+amino acid biosynthetic process ,GO:0008652,84,0,7.11,-, < 0.01,9.23E-04,2.87E-02
+protein folding ,GO:0006457,79,0,6.69,-, < 0.01,1.42E-03,4.11E-02
+alpha-amino acid biosynthetic process ,GO:1901607,79,0,6.69,-, < 0.01,1.42E-03,4.07E-02
+alpha-amino acid metabolic process ,GO:1901605,101,0,8.55,-, < 0.01,1.57E-04,6.77E-03
+oxoacid metabolic process ,GO:0043436,189,0,16,-, < 0.01,4.21E-08,5.36E-06
+organic acid biosynthetic process ,GO:0016053,111,0,9.4,-, < 0.01,6.48E-05,3.11E-03
+generation of precursor metabolites and energy ,GO:0006091,84,0,7.11,-, < 0.01,9.23E-04,2.84E-02
+organic acid metabolic process ,GO:0006082,189,0,16,-, < 0.01,4.21E-08,5.13E-06
+carboxylic acid metabolic process ,GO:0019752,183,0,15.5,-, < 0.01,6.62E-08,7.74E-06
+carboxylic acid biosynthetic process ,GO:0046394,111,0,9.4,-, < 0.01,6.48E-05,3.06E-03

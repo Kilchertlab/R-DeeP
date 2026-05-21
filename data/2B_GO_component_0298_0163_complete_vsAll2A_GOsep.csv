@@ -1,0 +1,67 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+RNA polymerase III complex ,GO:0005666,10,9,2.2,+,4.09,8.74E-06,2.11E-04
+cytosolic small ribosomal subunit ,GO:0022627,52,45,11.44,+,3.93,3.41E-24,1.78E-22
+cytosolic ribosome ,GO:0022626,128,107,28.16,+,3.8,1.35E-57,1.41E-55
+cytosolic large ribosomal subunit ,GO:0022625,77,64,16.94,+,3.78,1.58E-32,1.24E-30
+small ribosomal subunit ,GO:0015935,61,50,13.42,+,3.73,1.14E-24,6.51E-23
+ribosomal subunit ,GO:0044391,148,118,32.56,+,3.62,5.58E-60,1.75E-57
+ribosome ,GO:0005840,151,119,33.22,+,3.58,1.64E-59,3.44E-57
+large ribosomal subunit ,GO:0015934,89,70,19.58,+,3.58,9.28E-33,8.33E-31
+"preribosome, large subunit precursor ",GO:0030687,20,15,4.4,+,3.41,5.15E-07,1.47E-05
+preribosome ,GO:0030684,100,74,22,+,3.36,1.40E-31,9.77E-30
+ribonucleoprotein complex ,GO:1990904,249,161,54.78,+,2.94,1.01E-64,6.37E-62
+RNA polymerase I complex ,GO:0005736,13,8,2.86,+,2.8,2.26E-03,2.63E-02
+nucleolus ,GO:0005730,146,85,32.12,+,2.65,9.43E-25,5.92E-23
+sno(s)RNA-containing ribonucleoprotein complex ,GO:0005732,14,8,3.08,+,2.6,4.28E-03,4.20E-02
+cytoplasmic stress granule ,GO:0010494,19,10,4.18,+,2.39,3.11E-03,3.49E-02
+organellar ribosome ,GO:0000313,21,11,4.62,+,2.38,2.02E-03,2.44E-02
+mitochondrial ribosome ,GO:0005761,21,11,4.62,+,2.38,2.02E-03,2.39E-02
+intracellular membraneless organelle ,GO:0043232,413,202,90.85,+,2.22,2.92E-58,4.58E-56
+membraneless organelle ,GO:0043228,413,202,90.85,+,2.22,2.92E-58,3.67E-56
+DNA-directed RNA polymerase complex ,GO:0000428,31,14,6.82,+,2.05,3.48E-03,3.70E-02
+RNA polymerase complex ,GO:0030880,31,14,6.82,+,2.05,3.48E-03,3.64E-02
+nuclear lumen ,GO:0031981,205,92,45.1,+,2.04,3.82E-16,1.71E-14
+intracellular organelle lumen ,GO:0070013,312,108,68.63,+,1.57,1.62E-09,6.36E-08
+membrane-enclosed lumen ,GO:0031974,312,108,68.63,+,1.57,1.62E-09,5.98E-08
+organelle lumen ,GO:0043233,312,108,68.63,+,1.57,1.62E-09,5.65E-08
+protein-containing complex ,GO:0032991,619,205,136.17,+,1.51,6.90E-23,3.33E-21
+nuclear protein-containing complex ,GO:0140513,134,44,29.48,+,1.49,1.90E-03,2.34E-02
+intracellular organelle ,GO:0043229,1038,242,228.34,+,1.06,3.38E-03,3.73E-02
+organelle ,GO:0043226,1038,242,228.34,+,1.06,3.38E-03,3.66E-02
+cytoplasm ,GO:0005737,1087,219,239.12,-,0.92,3.03E-06,7.62E-05
+intracellular membrane-bounded organelle ,GO:0043231,935,176,205.68,-,0.86,1.05E-06,2.86E-05
+membrane-bounded organelle ,GO:0043227,935,176,205.68,-,0.86,1.05E-06,2.74E-05
+mitochondrion ,GO:0005739,191,21,42.02,-,0.5,3.54E-05,6.74E-04
+membrane ,GO:0016020,272,28,59.84,-,0.47,2.74E-08,8.61E-07
+organelle membrane ,GO:0031090,217,21,47.74,-,0.44,2.96E-07,8.85E-06
+cell periphery ,GO:0071944,113,9,24.86,-,0.36,6.40E-05,1.15E-03
+endoplasmic reticulum membrane ,GO:0005789,79,6,17.38,-,0.35,6.58E-04,1.03E-02
+nuclear outer membrane-endoplasmic reticulum membrane network ,GO:0042175,79,6,17.38,-,0.35,6.58E-04,1.01E-02
+endoplasmic reticulum subcompartment ,GO:0098827,81,6,17.82,-,0.34,4.48E-04,7.22E-03
+endoplasmic reticulum ,GO:0005783,123,9,27.06,-,0.33,8.97E-06,2.09E-04
+endomembrane system ,GO:0012505,202,14,44.44,-,0.32,6.95E-10,2.91E-08
+organelle subcompartment ,GO:0031984,91,6,20.02,-,0.3,6.23E-05,1.15E-03
+cell cortex ,GO:0005938,64,4,14.08,-,0.28,9.22E-04,1.35E-02
+cell pole ,GO:0060187,49,3,10.78,-,0.28,4.22E-03,4.28E-02
+cell tip ,GO:0051286,49,3,10.78,-,0.28,4.22E-03,4.21E-02
+actin cytoskeleton ,GO:0015629,42,2,9.24,-,0.22,3.76E-03,3.87E-02
+membrane protein complex ,GO:0098796,86,4,18.92,-,0.21,9.30E-06,2.09E-04
+Golgi apparatus ,GO:0005794,74,3,16.28,-,0.18,1.73E-05,3.51E-04
+cytoplasmic vesicle membrane ,GO:0030659,33,1,7.26,-,0.14,4.59E-03,4.43E-02
+vesicle membrane ,GO:0012506,33,1,7.26,-,0.14,4.59E-03,4.37E-02
+coated vesicle ,GO:0030135,34,1,7.48,-,0.13,2.94E-03,3.36E-02
+Golgi membrane ,GO:0000139,37,1,8.14,-,0.12,1.89E-03,2.38E-02
+peptidase complex ,GO:1905368,38,1,8.36,-,0.12,1.19E-03,1.60E-02
+cortical actin cytoskeleton ,GO:0030864,39,1,8.58,-,0.12,1.21E-03,1.59E-02
+cortical cytoskeleton ,GO:0030863,41,1,9.02,-,0.11,7.74E-04,1.16E-02
+bounding membrane of organelle ,GO:0098588,99,2,21.78,-,0.09,6.62E-09,2.19E-07
+cytoplasmic vesicle ,GO:0031410,56,1,12.32,-,0.08,1.89E-05,3.70E-04
+intracellular vesicle ,GO:0097708,57,1,12.54,-,0.08,1.19E-05,2.49E-04
+vesicle ,GO:0031982,58,1,12.76,-,0.08,1.18E-05,2.56E-04
+fungal-type vacuole ,GO:0000324,29,0,6.38,-, < 0.01,1.03E-03,1.48E-02
+lytic vacuole ,GO:0000323,29,0,6.38,-, < 0.01,1.03E-03,1.44E-02
+storage vacuole ,GO:0000322,29,0,6.38,-, < 0.01,1.03E-03,1.41E-02
+vacuolar membrane ,GO:0005774,28,0,6.16,-, < 0.01,1.76E-03,2.26E-02
+vacuole ,GO:0005773,33,0,7.26,-, < 0.01,3.94E-04,6.52E-03
+endopeptidase complex ,GO:1905369,37,0,8.14,-, < 0.01,1.51E-04,2.63E-03
+proteasome complex ,GO:0000502,35,0,7.7,-, < 0.01,2.44E-04,4.14E-03

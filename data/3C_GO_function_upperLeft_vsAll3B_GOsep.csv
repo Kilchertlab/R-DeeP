@@ -1,0 +1,15 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+quinol-cytochrome-c reductase activity ,GO:0008121,6,6,1.25,+,4.8,7.90E-05,1.19E-02
+oxidoreduction-driven active transmembrane transporter activity ,GO:0015453,11,9,2.29,+,3.93,2.50E-05,8.28E-03
+protein transmembrane transporter activity ,GO:0008320,9,7,1.87,+,3.74,3.94E-04,5.01E-02
+macromolecule transmembrane transporter activity ,GO:0022884,9,7,1.87,+,3.74,3.94E-04,4.65E-02
+protein transporter activity ,GO:0140318,11,8,2.29,+,3.49,3.01E-04,4.16E-02
+DNA-directed RNA polymerase activity ,GO:0003899,24,14,5,+,2.8,5.80E-05,1.37E-02
+RNA polymerase activity ,GO:0097747,24,14,5,+,2.8,5.80E-05,1.20E-02
+5'-3' RNA polymerase activity ,GO:0034062,24,14,5,+,2.8,5.80E-05,1.07E-02
+rRNA binding ,GO:0019843,47,24,9.79,+,2.45,3.11E-06,1.72E-03
+structural constituent of ribosome ,GO:0003735,172,87,35.81,+,2.43,4.59E-20,7.59E-17
+structural molecule activity ,GO:0005198,210,92,43.72,+,2.1,8.62E-16,7.13E-13
+transmembrane transporter activity ,GO:0022857,85,35,17.7,+,1.98,1.35E-05,5.57E-03
+transporter activity ,GO:0005215,101,38,21.03,+,1.81,7.00E-05,1.16E-02
+catalytic activity ,GO:0003824,927,156,193,-,0.81,2.85E-05,7.86E-03

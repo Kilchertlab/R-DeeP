@@ -1,0 +1,51 @@
+GO_term,GO_accession,REFLIST_count,upload_count,upload_expected,upload_direction,upload_foldEnrichment,upload_pval,upload_FDR
+U6 snRNP ,GO:0005688,6,5,0.51,+,9.84,2.29E-05,8.82E-04
+Lsm2-8 complex ,GO:0120115,5,4,0.42,+,9.45,2.32E-04,5.64E-03
+Lsm1-7-Pat1 complex ,GO:1990726,5,4,0.42,+,9.45,2.32E-04,5.46E-03
+telomerase holoenzyme complex ,GO:0005697,5,4,0.42,+,9.45,2.32E-04,5.29E-03
+commitment complex ,GO:0000243,8,5,0.68,+,7.38,1.86E-04,4.68E-03
+RNA cap binding complex ,GO:0034518,7,4,0.59,+,6.75,1.42E-03,2.35E-02
+nuclear body ,GO:0016604,9,5,0.76,+,6.56,3.90E-04,8.37E-03
+mRNA cleavage factor complex ,GO:0005849,9,5,0.76,+,6.56,3.90E-04,8.13E-03
+mRNA cleavage and polyadenylation specificity factor complex ,GO:0005847,8,4,0.68,+,5.9,2.65E-03,4.02E-02
+"eukaryotic translation initiation factor 3 complex, eIF3e ",GO:0071540,8,4,0.68,+,5.9,2.65E-03,3.94E-02
+spliceosomal tri-snRNP complex ,GO:0097526,20,10,1.69,+,5.9,1.26E-06,7.09E-05
+U4/U6 x U5 tri-snRNP complex ,GO:0046540,20,10,1.69,+,5.9,1.26E-06,6.59E-05
+Sm-like protein family complex ,GO:0120114,41,20,3.47,+,5.76,6.40E-12,1.17E-09
+Prp19 complex ,GO:0000974,19,9,1.61,+,5.59,7.90E-06,3.20E-04
+U5 snRNP ,GO:0005682,17,8,1.44,+,5.56,2.79E-05,1.02E-03
+spliceosomal snRNP complex ,GO:0097525,39,18,3.3,+,5.45,2.57E-10,3.13E-08
+small nuclear ribonucleoprotein complex ,GO:0030532,39,18,3.3,+,5.45,2.57E-10,2.68E-08
+precatalytic spliceosome ,GO:0071011,11,5,0.93,+,5.37,1.24E-03,2.27E-02
+eukaryotic translation initiation factor 3 complex ,GO:0005852,11,5,0.93,+,5.37,1.24E-03,2.21E-02
+U2-type spliceosomal complex ,GO:0005684,36,16,3.05,+,5.25,5.51E-09,5.02E-07
+eukaryotic 48S preinitiation complex ,GO:0033290,14,6,1.19,+,5.06,5.68E-04,1.15E-02
+spliceosomal complex ,GO:0005681,69,28,5.84,+,4.79,8.12E-14,2.97E-11
+U2 snRNP ,GO:0005686,20,8,1.69,+,4.72,1.16E-04,3.25E-03
+eukaryotic 43S preinitiation complex ,GO:0016282,13,5,1.1,+,4.54,3.01E-03,4.39E-02
+cytosolic translation preinitiation complex ,GO:0070993,16,6,1.35,+,4.43,1.31E-03,2.23E-02
+prespliceosome ,GO:0071010,24,9,2.03,+,4.43,7.70E-05,2.56E-03
+U2-type prespliceosome ,GO:0071004,24,9,2.03,+,4.43,7.70E-05,2.44E-03
+catalytic step 2 spliceosome ,GO:0071013,25,9,2.12,+,4.25,1.12E-04,3.26E-03
+ribonucleoprotein granule ,GO:0035770,42,15,3.56,+,4.22,5.66E-07,3.75E-05
+90S preribosome ,GO:0030686,17,6,1.44,+,4.17,1.89E-03,3.00E-02
+cytoplasmic ribonucleoprotein granule ,GO:0036464,40,14,3.39,+,4.13,1.84E-06,8.40E-05
+cytoplasmic stress granule ,GO:0010494,29,10,2.46,+,4.07,6.97E-05,2.42E-03
+small-subunit processome ,GO:0032040,25,8,2.12,+,3.78,6.87E-04,1.36E-02
+post-mRNA release spliceosomal complex ,GO:0071014,35,11,2.96,+,3.71,7.92E-05,2.41E-03
+nuclear protein-containing complex ,GO:0140513,245,65,20.75,+,3.13,1.21E-20,8.81E-18
+supramolecular complex ,GO:0099080,64,15,5.42,+,2.77,1.74E-04,4.52E-03
+ribonucleoprotein complex ,GO:1990904,356,69,30.15,+,2.29,9.42E-14,2.29E-11
+nucleolus ,GO:0005730,194,37,16.43,+,2.25,7.53E-07,4.58E-05
+nuclear lumen ,GO:0031981,277,48,23.46,+,2.05,1.46E-07,1.06E-05
+protein-containing complex ,GO:0032991,865,106,73.25,+,1.45,5.91E-08,4.80E-06
+intracellular membraneless organelle ,GO:0043232,563,67,47.68,+,1.41,7.38E-04,1.42E-02
+membraneless organelle ,GO:0043228,563,67,47.68,+,1.41,7.38E-04,1.38E-02
+nucleus ,GO:0005634,1007,114,85.27,+,1.34,1.42E-06,6.93E-05
+cytoplasm ,GO:0005737,1640,110,138.88,-,0.79,4.02E-11,5.87E-09
+membrane ,GO:0016020,445,19,37.68,-,0.5,1.29E-04,3.49E-03
+organelle envelope ,GO:0031967,203,6,17.19,-,0.35,1.26E-03,2.20E-02
+mitochondrion ,GO:0005739,308,7,26.08,-,0.27,2.80E-06,1.20E-04
+cytosolic ribosome ,GO:0022626,130,2,11.01,-,0.18,1.51E-03,2.44E-02
+membrane protein complex ,GO:0098796,122,1,10.33,-,0.1,3.07E-04,6.78E-03
+small ribosomal subunit ,GO:0015935,73,0,6.18,-, < 0.01,2.17E-03,3.37E-02
